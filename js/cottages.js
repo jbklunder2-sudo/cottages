@@ -27,7 +27,7 @@ const cottages = [
         id: "c4",
         name: "Small One Bedroom Cottage",
         page: "cottage-4.html",
-        rate: "$280 / night",
+        rate: "$280 / night (excluding long weekends)",
         airbnbIcal: "https://www.airbnb.ca/calendar/ical/1061283804221607481.ics?t=1a4ed4ae30c8482f8aa48b465f97200d"
         },
     
